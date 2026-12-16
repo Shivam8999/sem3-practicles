@@ -1,0 +1,21 @@
+<div>
+<h2>Employee Details</h2>
+<table>
+<thead>
+<tr>
+<th>Employee Name</th>
+<th>Employee ID</th>
+<th>Pin Code</th>
+<th>Address</th>
+</tr>
+</thead>
+<tbody>
+<tr *ngFor="let emp of employees">
+<td>{{ emp.name }}</td>
+<td>{{ emp.empId }}</td>
+<td>{{ emp.pinCode }}</td>
+<td>{{ emp.address }}</td>
+</tr>
+</tbody>
+</table>
+</div>

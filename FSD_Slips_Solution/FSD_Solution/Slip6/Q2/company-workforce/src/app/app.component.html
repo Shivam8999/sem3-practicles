@@ -1,0 +1,15 @@
+<div class="container">
+<h2>Company Search by Workforce</h2>
+<button (click)="findCompany()">
+Find Company with Workforce > 30
+</button>
+<div *ngIf="foundCompany; else notFound">
+<h3>Found Company:</h3>
+<p><strong>ID:</strong> {{ foundCompany.id }}</p>
+<p><strong>Name:</strong> {{ foundCompany.name }}</p>
+<p><strong>Workforce:</strong> {{ foundCompany.workforce }}</p>
+</div>
+<ng-template #notFound>
+<p>No company found with workforce greater than 30.</p>
+</ng-template>
+</div>

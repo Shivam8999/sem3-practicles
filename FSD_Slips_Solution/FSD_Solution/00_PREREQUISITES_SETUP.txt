@@ -1,0 +1,60 @@
+================================================================================
+FSD-II PRACTICAL EXAM SLIPS (ANGULAR 13, NODE.JS & EXPRESS.JS)
+ONE-TIME BEGINNER SETUP GUIDE
+================================================================================
+Subject : CS-611-MJP: Lab Course on CS-610-MJ (Full Stack Development - II)
+Course  : Savitribai Phule Pune University (SPPU) M.Sc. (Computer Science) Sem-III
+Source  : https://pratibharupali.blogspot.com/
+
+Before creating any Slip solution, perform these one-time setup steps on your
+computer (Windows PowerShell / Command Prompt).
+
+--------------------------------------------------------------------------------
+STEP 1: INSTALL NODE.JS (RECOMMENDED: NODE.JS v16, v18, OR v20 LTS)
+--------------------------------------------------------------------------------
+1. Download and install Node.js LTS from: https://nodejs.org/
+   (Node.js v20.18.0 LTS works cleanly with Angular 13, Node.js, and Express.js.)
+2. Open a NEW PowerShell or Command Prompt window and verify installation:
+
+   node -v
+   npm -v
+
+   Both commands should print version numbers (for example: v20.18.0 and 10.8.2).
+
+--------------------------------------------------------------------------------
+STEP 2: INSTALL ANGULAR 13 CLI GLOBALLY (REQUIRED FOR ANGULAR QUESTIONS)
+--------------------------------------------------------------------------------
+Run this command once to install Angular CLI version 13 globally:
+
+   npm install -g @angular/cli@13
+
+Verify Angular CLI is installed:
+
+   ng version
+
+Expected output shows:
+   Angular CLI: 13.3.11
+
+NOTE FOR WINDOWS POWERSHELL USERS:
+If running `ng` shows "running scripts is disabled on this system", either:
+  Option A: Use Command Prompt (`cmd.exe`) instead of PowerShell, OR
+  Option B: Run this once in PowerShell:
+            Set-ExecutionPolicy -Scope CurrentUser -ExecutionPolicy RemoteSigned
+
+--------------------------------------------------------------------------------
+STEP 3: HOW TO USE THIS SHAREABLE "FSD_Solution" FOLDER
+--------------------------------------------------------------------------------
+Inside every Slip folder (Slip1 to Slip15), each question (Q1 and Q2) contains:
+  1. README.txt       -> Beginner-friendly step-by-step commands, file paths,
+                         exact blog code to copy/paste, and how to run & test.
+  2. <project-folder> -> Contains ONLY the exact code files you need to create
+                         or edit (no node_modules or boilerplate clutter).
+
+Workflow for ANY question:
+  1. Open README.txt inside SlipX\QY\.
+  2. Run the "Create Project & Install Packages" commands in terminal.
+  3. Copy the files from FSD_Solution\SlipX\QY\<project-folder>\ into the
+     matching paths of the new project you created (OR copy/paste directly from
+     README.txt).
+  4. Run the "How to Run & Verify Output" command!
+================================================================================

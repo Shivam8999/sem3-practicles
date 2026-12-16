@@ -1,0 +1,15 @@
+<h2>Student data</h2>
+<table border="1">
+  <tr>
+    <th>ID</th>
+    <th>Name</th>
+    <th>Course</th>
+    <th>Marks</th>
+  </tr>
+  <tr *ngFor="let s of students">
+    <td>{{ s.id }}</td>
+    <td>{{ s.name }}</td>
+    <td>{{ s.course }}</td>
+    <td>{{ s.marks }}</td>
+  </tr>
+</table>

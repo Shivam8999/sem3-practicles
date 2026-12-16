@@ -1,0 +1,24 @@
+<div>
+    <h2>Add Two Numbers</h2>
+
+    <label>
+      First Number:
+      <input type="number" [(ngModel)]="num1">
+    </label>
+    <br>
+
+    <label>
+      Second Number:
+      <input type="number" [(ngModel)]="num2">
+    </label>
+    <br><br>
+
+    <button (click)="add()" [disabled]="disableButton">
+      Compute Sum
+    </button>
+    <br><br>
+
+    <h3 *ngIf="showResult">
+      Result: {{ result }}
+    </h3>
+</div>

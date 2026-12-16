@@ -1,0 +1,5 @@
+<h1>{{ title }}</h1>
+<button (click)="showGames()">Show Games</button>
+<ul *ngIf="showGamesList">
+<li *ngFor="let game of games">{{ game }}</li>
+</ul>

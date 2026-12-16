@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="http://www.springframework.org/schema/beans
+       http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <!-- Bean definition for Employee 1 -->
+    <bean id="emp1" class="Employee">
+        <property name="id" value="101" />
+        <property name="name" value="Alice Smith" />
+        <property name="department" value="Engineering" />
+        <property name="designation" value="Software Architect" />
+        <property name="salary" value="95000" />
+    </bean>
+
+    <!-- Bean definition for Employee 2 -->
+    <bean id="emp2" class="Employee">
+        <property name="id" value="102" />
+        <property name="name" value="Bob Jones" />
+        <property name="department" value="HR" />
+        <property name="designation" value="HR Manager" />
+        <property name="salary" value="75000" />
+    </bean>
+
+    <!-- HRService Bean with injected Company Name -->
+    <bean id="hrService" class="HRService">
+        <property name="companyName" value="TechCorp Solutions Pvt Ltd" />
+    </bean>
+
+</beans>
